@@ -1,0 +1,36 @@
+Template and asset provenance
+
+The preprint layout is adapted from fairmeta.cls v1.1, author dlp@meta.com,
+as distributed in the TeX source of Context Language Models,
+Rulin Shao et al., arXiv:2609.37725v1.
+Source: https://arxiv.org/src/2609.37725v1
+Paper: https://arxiv.org/abs/2609.37725
+Article license: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+The adaptation adds warm orange colors, centered authors, and reusable
+interfaces for the abstract, project/code links, institutional mark, and
+heading colors. It removes the original institutional branding.
+
+Optimistic.ttf and optimistic.tfm are retained unchanged from that source.
+Their embedded notices are preserved. The article's license statement is
+recorded as provenance and does not replace third-party asset terms.
+
+plainnat.bst is retained unchanged. Its embedded notice identifies
+Copyright 1993-2007 Patrick W Daly and distribution under the LaTeX
+Project Public License, version 1 or later.
+
+The University of Texas at Austin logo was obtained from the university's
+official University Marketing and Communications website.
+Source SVG:
+https://umac.utexas.edu/wp-content/themes/bellmont/dist/images/utexas-primary-horizontal-logo.svg
+The accompanying PDF is a high-resolution rendering of that SVG.
+The university's marks remain its property. Including the mark does not
+imply endorsement of this template or of research using it.
+
+All paper content in main.tex is generic example material. No research
+manuscript, author list, experimental data, or project-specific figures
+are included.
+
+This is an independent preprint template, not an official UT Austin or
+arXiv template.

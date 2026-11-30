@@ -1,0 +1,71 @@
+% Generic example for UT Austin research papers.
+% Compile with pdfLaTeX and BibTeX. Replace the sample content before use.
+\documentclass{utpreprint}
+
+\title{An Example Research Paper}
+\author{%
+  \bfseries First Author \quad Second Author \\
+  \normalfont\small The University of Texas at Austin
+}
+\date{\today}
+\hypersetup{pdfauthor={First Author, Second Author}}
+
+% Empty URLs display labels without adding hyperlinks.
+% Supply your URLs, or remove these commands to hide the labels.
+\preprintproject{}
+\preprintcode{}
+\preprintlogo[0.75cm]{assets/utexas-logo.pdf}
+
+% Optional palette overrides. Values are HTML hex codes without a leading #.
+% \preprintcolors{A55F32}{F7F2EB}{A17B61} % Title, panel, links and citations
+% \preprintheadingcolor{9D5C34}         % Section and subsection headings
+
+\preprintabstract{%
+  This example demonstrates a preprint layout for research papers from
+  The University of Texas at Austin. It pairs warm orange headings with
+  restrained citation colors and a serif text and mathematics family.
+  Replace this paragraph with a concise account of your research problem,
+  approach, and findings. All content below is illustrative and makes
+  no research claims.
+}
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+Introduce the problem, identify the gap in existing work, and state the main
+contribution. This starter includes an equation, a table, and an author--year
+citation \citep{knuth1984texbook}. Use \verb|\citet| for a citation within a
+sentence, as in \citet{knuth1984texbook}.
+
+\section{Method}
+As a generic example, write an empirical objective as
+\begin{equation}
+  \mathcal{L}(\theta) = \frac{1}{n}\sum_{i=1}^{n}
+  \ell\bigl(f_\theta(x_i),y_i\bigr).
+  \label{eq:objective}
+\end{equation}
+Here, $n$ is the number of examples, $f_\theta$ is a model with parameters
+$\theta$, and $\ell$ is a loss function. Explain each symbol and refer back
+to Equation~\ref{eq:objective} when developing the method.
+
+\section{Results}
+Table~\ref{tab:example} illustrates a compact comparison. The dashes are
+placeholders, not experimental measurements.
+\begin{table}[ht]
+  \centering
+  \caption{Example results layout. Replace the placeholders with your data.}
+  \label{tab:example}
+  \begin{tabular}{lcc}
+    \toprule
+    Method & Metric A & Metric B \\
+    \midrule
+    Baseline & --- & --- \\
+    Proposed method & --- & --- \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}
