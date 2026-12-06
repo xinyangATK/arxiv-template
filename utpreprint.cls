@@ -4,9 +4,14 @@
 % A project outside this folder sets \preprinttemplatedir before loading the class.
 \NeedsTeXFormat{LaTeX2e}
 \edef\preprint@classname{\@currpath\@currname}
-\expandafter\ProvidesClass\expandafter{\preprint@classname}[2026/11/30 v1.0 UT Austin arXiv preprint]
+\expandafter\ProvidesClass\expandafter{\preprint@classname}[2026/12/05 v1.0.1 UT Austin arXiv preprint]
 \RequirePackage{iftex}
 \RequirePDFTeX
+% Encode word spaces for PDF copy/paste without changing the typeset layout.
+\AtBeginDocument{%
+  \pdfglyphtounicode{space}{0020}%
+  \pdfinterwordspaceon
+}
 \providecommand{\preprinttemplatedir}{.}
 \PassOptionsToPackage{table}{xcolor}
 \LoadClassWithOptions{article}

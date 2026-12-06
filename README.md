@@ -22,6 +22,8 @@ make
 
 The PDF is written to `build/main.pdf`. Run `make clean` to remove generated build files.
 
+The template includes explicit word-space characters in the PDF for more reliable copying and pasting.
+
 ## Make it yours
 
 Edit `main.tex` to replace the example title, authors, abstract, and sections. Add references to `references.bib`.
